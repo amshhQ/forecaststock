@@ -1,8 +1,10 @@
-import { useQuery } from '@tanstack/react-query'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
+import { useState } from 'react'
 import { Link } from 'react-router'
+import { toast } from 'sonner'
 import { api } from '../api/client'
-import { Card, Empty, ErrorMessage, InfoLink, InfoTip, LinkButton, Loading, PageHeader, Table, td, th } from '../components/ui'
-import { addDays, formatDate, formatNumber, weekLabel } from '../lib/format'
+import { Button, Card, Empty, ErrorMessage, InfoLink, InfoTip, LinkButton, Loading, PageHeader, Table, td, th } from '../components/ui'
+import { addDays, formatDate, formatNumber, formatWeek, mapeLabel, todayDate, weekLabel } from '../lib/format'
 import { useAuthStore } from '../stores/authStore'
 
 const STATUS_TILES = [
@@ -19,9 +21,73 @@ const INFO = {
   note: ['Status di halaman ini dihitung tanpa skenario. Pengaruh skenario dilihat di Rekomendasi Stok.'],
 }
 
+async function buildReport(user, d, items) {
+  const { STYLE, buildXlsx } = await import('../lib/xlsx')
+  const today = todayDate()
+  const week = items.find((r) => r.forecast)?.forecast.week_start
+  const statusLabel = Object.fromEntries(STATUS_TILES.map(([key, label]) => [key, label]))
+  const info = (label, value) => [[label, STYLE.bold], [value, typeof value === 'number' ? STYLE.num : 0]]
+  const summary = [
+    [['Laporan Stok dan Prediksi Penjualan', STYLE.title]],
+    [],
+    info('Toko', user?.store_name ?? user?.name),
+    info('Tanggal laporan', formatDate(today)),
+    info('Penjualan lengkap sampai', d.last_week ? formatDate(addDays(d.last_week, 6)) : '-'),
+    info('Prediksi untuk minggu', week ? formatWeek(week) : '-'),
+    [],
+    [['Status stok', STYLE.header], ['Jumlah produk', STYLE.header]],
+    ...STATUS_TILES.map(([key, label]) => [[label, STYLE[key]], [d.status[key], STYLE.int]]),
+    [['Total produk', STYLE.text], [d.total_products, STYLE.int]],
+    [['Stok di bawah minimum', STYLE.text], [d.low_stock.length, STYLE.int]],
+  ]
+  const header = ['SKU', 'Produk', 'Satuan', 'Stok', 'Stok minimum', 'Minggu data', 'Prediksi', 'MAPE', 'Akurasi', 'Target stok', 'Jumlah beli', 'Status', 'Di bawah minimum']
+  const products = [
+    header.map((h) => [h, STYLE.header]),
+    ...items.map((r) => [
+      [r.product.sku, STYLE.text],
+      [r.product.name, STYLE.text],
+      [r.product.unit, STYLE.text],
+      [r.product.current_stock, STYLE.int],
+      [r.product.min_stock, STYLE.int],
+      [r.weeks_of_data, STYLE.int],
+      [r.forecast?.value, STYLE.dec],
+      [r.accuracy?.mape, STYLE.pct],
+      [mapeLabel(r.accuracy?.mape) ?? (r.forecast ? 'belum bisa diukur' : '-'), STYLE.text],
+      [r.target_stock, STYLE.int],
+      [r.recommended_quantity, STYLE.int],
+      [statusLabel[r.status] ?? r.status, STYLE[r.status] ?? STYLE.text],
+      [r.product.current_stock <= r.product.min_stock ? 'Ya' : 'Tidak', STYLE.text],
+    ]),
+  ]
+  const blob = buildXlsx([
+    { name: 'Ringkasan', cols: [28, 30], rows: summary },
+    { name: 'Produk', cols: [11, 26, 10, 9, 11, 10, 11, 10, 17, 11, 11, 15, 12], rows: products, freeze: true, filter: `A1:M${products.length}` },
+  ])
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = `laporan-stok-${today}.xlsx`
+  link.click()
+  URL.revokeObjectURL(url)
+}
+
 export default function DashboardPage() {
   const user = useAuthStore((s) => s.user)
   const dashboard = useQuery({ queryKey: ['forecasts', 'dashboard'], queryFn: () => api('/dashboard') })
+  const queryClient = useQueryClient()
+  const [downloading, setDownloading] = useState(false)
+
+  async function downloadReport() {
+    setDownloading(true)
+    try {
+      const data = await queryClient.fetchQuery({ queryKey: ['forecasts', 'recommendations', ''], queryFn: () => api('/recommendations') })
+      await buildReport(user, dashboard.data, data.items)
+    } catch (error) {
+      toast.error(error.message)
+    } finally {
+      setDownloading(false)
+    }
+  }
 
   if (dashboard.isPending) return <Loading label="Menyiapkan ringkasan…" />
   if (dashboard.isError) return <ErrorMessage error={dashboard.error} onRetry={() => dashboard.refetch()} />
@@ -49,6 +115,11 @@ export default function DashboardPage() {
         title={`Halo, ${user?.name ?? ''}`}
         description={summary.join(' ')}
         info={INFO}
+        actions={
+          <Button variant="secondary" onClick={downloadReport} disabled={downloading}>
+            {downloading ? 'Menyiapkan laporan…' : 'Download Report'}
+          </Button>
+        }
       />
 
       {d.low_stock.length > 0 && (
