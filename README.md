@@ -9,7 +9,7 @@ Proyek semester 1, Fast Track Ilmu Komputer, Universitas Cakrawala.
 - Daftar akun toko dengan jenis usaha (warung, toko bangunan, apotek, dll.); kategori awal dan saran satuan menyesuaikan
 - Data produk, kategori, dan penjualan per tanggal yang bisa dicatat kapan saja (input manual atau impor CSV)
 - Stok berkurang otomatis saat penjualan dicatat; barang masuk, barang rusak, stok opname, dan riwayat stok per produk
-- Peringatan stok menipis di Dashboard
+- Peringatan stok menipis di Dashboard, dan tombol Download Report yang menyimpan ringkasan serta data stok dan prediksi semua produk dalam file Excel
 - Prediksi penjualan minggu depan per produk dari penjualan yang dijumlah per minggu: tren (Y = a + bX) dikali indeks musim
 - Akurasi prediksi per produk: MAPE dari uji mundur 8 minggu terakhir
 - Grafik penjualan, garis tren, dan prediksi, beserta rincian hitungannya
