@@ -18,7 +18,7 @@ class ApiTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        Carbon::setTestNow('2026-11-23');
+        Carbon::setTestNow('2026-12-07');
     }
 
     private function demoUser(): User
@@ -115,7 +115,7 @@ class ApiTest extends TestCase
 
         $this->getJson("/api/forecasts/{$productId}")
             ->assertOk()
-            ->assertJsonCount(109, 'history')
+            ->assertJsonCount(111, 'history')
             ->assertJsonStructure(['history' => [['week_start', 'quantity', 'trend']]]);
     }
 
@@ -139,7 +139,7 @@ class ApiTest extends TestCase
 
         $this->postJson('/api/sales', [
             'product_id' => $demo->products()->where('sku', 'AIR-600')->first()->id,
-            'sale_date' => '2026-11-18',
+            'sale_date' => '2026-12-02',
             'quantity' => 10,
         ])->assertCreated();
     }
@@ -153,7 +153,7 @@ class ApiTest extends TestCase
             ."TIDAK-ADA,2026-11-02,5\n"
             ."GLP-1KG,2026-11-03,5\n"
             ."AIR-600,2026-11-02,abc\n"
-            ."TLR-1KG,2026-11-24,5\n";
+            ."TLR-1KG,2026-12-08,5\n";
 
         $this->post('/api/sales/import', ['file' => UploadedFile::fake()->createWithContent('penjualan.csv', $csv)], ['Accept' => 'application/json'])
             ->assertOk()
@@ -170,7 +170,7 @@ class ApiTest extends TestCase
         $this->getJson('/api/dashboard')
             ->assertOk()
             ->assertJsonPath('total_products', 7)
-            ->assertJsonPath('last_week', '2026-11-16')
+            ->assertJsonPath('last_week', '2026-11-30')
             ->assertJsonCount(5, 'top_forecasts');
     }
 
@@ -181,7 +181,7 @@ class ApiTest extends TestCase
 
         $this->postJson('/api/sales', [
             'product_id' => $demo->products()->first()->id,
-            'sale_date' => '2026-11-24',
+            'sale_date' => '2026-12-08',
             'quantity' => 10,
         ])->assertStatus(422)->assertJsonValidationErrors('sale_date');
     }

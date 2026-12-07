@@ -4,12 +4,12 @@ Data dibuat untuk minimarket dengan 7 produk, satu kondisi per produk, supaya
 semua kondisi muncul di aplikasi: tren naik stabil (Beras), tren turun (Gula),
 musiman (Air Mineral), naik-turun tajam (Telur), sangat musiman dengan minggu
 tanpa penjualan (Es Krim), data belum setahun (Susu Kental Manis), dan produk
-baru yang mulai dijual 16 November 2026 (Teh Botol).
+baru yang mulai dijual 30 November 2026 (Teh Botol).
 
-Data dimulai 21 Oktober 2024 dan berakhir 22 November 2026, sehingga prediksinya
-untuk minggu 23 sampai 29 November 2026. Angka acaknya tetap disimulasikan sampai
+Data dimulai 21 Oktober 2024 dan berakhir 6 Desember 2026, sehingga prediksinya
+untuk minggu 7 sampai 13 Desember 2026. Angka acaknya tetap disimulasikan sampai
 akhir 2026 supaya riwayat penjualannya sama dengan versi sebelumnya, tetapi yang
-disimpan hanya sampai 22 November.
+disimpan hanya sampai 6 Desember.
 
 Pola musim adalah asumsi: kebutuhan pokok naik di bulan Lebaran (Maret-April)
 dan Desember, air mineral dan es krim naik saat kemarau (Juli-September) dan
@@ -29,7 +29,7 @@ DAILY_SEED = 2027
 DAY_WEIGHTS = [1.0, 0.9, 0.9, 1.0, 1.1, 1.3, 1.2]
 FIRST_WEEK = date(2024, 10, 21)
 SIMULATED_UNTIL = date(2026, 12, 31)
-LAST_DAY = date(2026, 11, 22)
+LAST_DAY = date(2026, 12, 6)
 TOTAL_WEEKS = (SIMULATED_UNTIL - FIRST_WEEK).days // 7 + 1
 OUTPUT_FILE = "sample_sales.csv"
 
@@ -44,7 +44,7 @@ PRODUCTS = [
     {"sku": "TLR-1KG", "name": "Telur Ayam 1 kg", "unit": "kg", "base": 30, "growth": 0.0, "noise": 0.45, "season": None},
     {"sku": "ESK-CUP", "name": "Es Krim Cup", "unit": "cup", "base": 10, "growth": 0.0, "noise": 0.30, "season": "es"},
     {"sku": "SKM-370", "name": "Susu Kental Manis 370 g", "unit": "kaleng", "base": 20, "growth": 1.0, "noise": 0.10, "season": None, "first_index": 74},
-    {"sku": "TEH-BTL", "name": "Teh Botol 350 ml", "unit": "botol", "base": 20, "growth": 0.0, "noise": 0.10, "season": None, "first_index": 108},
+    {"sku": "TEH-BTL", "name": "Teh Botol 350 ml", "unit": "botol", "base": 20, "growth": 0.0, "noise": 0.10, "season": None, "first_index": 110},
 ]
 
 
