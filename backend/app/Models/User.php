@@ -46,4 +46,9 @@ class User extends Authenticatable
     {
         return $this->hasMany(Scenario::class);
     }
+
+    public function chatLogs(): HasMany
+    {
+        return $this->hasMany(ChatLog::class);
+    }
 }

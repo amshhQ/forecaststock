@@ -15,6 +15,8 @@ Proyek semester 1, Fast Track Ilmu Komputer, Universitas Cakrawala.
 - Grafik penjualan, garis tren, dan prediksi, beserta rincian hitungannya
 - Target stok, jumlah restock, dan status stok (perlu restock, aman, berlebih)
 - Skenario penyesuaian manual untuk kondisi di luar pola biasa, untuk semua produk atau satu kategori
+- Asisten tanya jawab di setiap halaman: pertanyaan sehari-hari tentang prediksi, barang yang perlu dibeli, stok, akurasi, dan cara pakai dijawab dari hitungan yang sama dengan halaman aplikasi. Maksud pertanyaan ditebak dengan k-NN buatan sendiri, tanpa LLM atau layanan luar
+- Pemeriksaan data oleh asisten: penjualan yang tidak wajar (kemungkinan salah ketik), penjualan hari ini belum dicatat, selisih stok opname, prediksi kurang akurat, dan barang lama tidak terjual
 - Bukan aplikasi kasir: tidak ada harga, nota, atau laporan keuangan
 - Akun demo berisi data simulasi 7 produk minimarket yang mencakup semua kondisi stok, bisa di-reset dari banner akun demo
 
@@ -27,6 +29,7 @@ Dokumen SDLC (SRS, UML, ADR, test plan, panduan pengguna) disimpan terpisah dan 
 | `backend/` | REST API | Laravel 13, PHP 8.3, MySQL, Sanctum, PHPUnit |
 | `frontend/` | Antarmuka web (SPA) | React, Vite, Tailwind CSS, Zustand, TanStack Query, React Router, Recharts |
 | `scripts/forecast/` | Script Trend Moment untuk verifikasi (tidak di-hosting) | Python 3.13, PyTest |
+| `scripts/asisten/` | Contoh kalimat, pelatihan dan evaluasi model k-NN asisten. Hasilnya disimpan di `backend/resources/asisten/model.json` | Python 3.13, PyTest |
 
 ## Kebutuhan
 
@@ -59,11 +62,12 @@ Kalau tampilan berantakan atau data tidak muncul (API 404), cek apakah ada serve
 ## Pengujian
 
 ```powershell
-cd backend; php artisan test                              # 87 test
+cd backend; php artisan test                              # 126 test
 cd scripts/forecast; .venv\Scripts\python -m pytest -v    # 35 test
+cd scripts/asisten; python -m pytest -v                   # 29 test
 cd frontend; npx oxlint src; npm run build
 ```
 
 Ketiganya juga dijalankan otomatis oleh GitHub Actions setiap ada push ke `dev` atau `main`. Push ke `main` yang lulus semua test langsung dipasang ke server produksi di https://shubkhiz.com.
 
-Salah satu test memastikan hasil prediksi aplikasi (PHP) sama dengan hasil script Python untuk data yang sama.
+Salah satu test memastikan hasil prediksi aplikasi (PHP) sama dengan hasil script Python untuk data yang sama. Test lain memastikan tebakan maksud asisten di PHP sama dengan script Python, dan angka jawaban asisten sama dengan halaman aplikasi.

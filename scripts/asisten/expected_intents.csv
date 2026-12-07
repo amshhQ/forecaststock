@@ -1,0 +1,356 @@
+teks,label,kemiripan
+berapa prediksi produk minggu depan,prediksi,0.999999
+prediksi penjualan produk,prediksi,1.000001
+brp prediksi produk mgg ini,prediksi,1.000000
+kira kira produk laku berapa minggu ini,prediksi,0.999999
+perkiraan penjualan produk minggu depan berapa,prediksi,1.000000
+produk bakal laku berapa,prediksi,0.999999
+minggu ini produk diperkirakan terjual berapa,prediksi,0.683812
+ramalan laku produk minggu depan,prediksi,1.000000
+prediksi produk,prediksi,1.000000
+berapa perkiraan produk yang laku,prediksi,1.000000
+produk minggu depan laku banyak tidak,prediksi,1.000000
+tolong prediksi produk,prediksi,1.000000
+barang apa yang paling laku minggu ini,prediksi,0.999999
+produk paling laris minggu depan apa,prediksi,1.000000
+prediksi penjualan minggu depan,prediksi,1.000000
+prediksi semua barang,prediksi,1.000000
+perkiraan barang terjual minggu ini,prediksi,0.727783
+berapa banyak produk yang bakal terjual,prediksi,1.000000
+kira kira penjualan produk naik atau turun minggu depan,prediksi,0.999999
+hasil prediksi produk,akurasi,1.000000
+produk diprediksi laku berapa,prediksi,1.000000
+minggu depan produk terjual kira kira berapa,prediksi,0.650292
+gmn prediksi produk mgg dpn,prediksi,0.685336
+lihat prediksi produk,stok,1.000000
+angka prediksi produk berapa,alasan,0.846167
+barang yang diperkirakan paling banyak terjual,prediksi,1.000000
+barang apa saja yang harus dibeli,perlu_beli,1.000000
+brg apa aja yg hrs dibeli mgg ini,perlu_beli,1.000000
+apa saja yang perlu direstock,perlu_beli,1.000000
+daftar belanja minggu ini,perlu_beli,1.000001
+besok kulakan apa saja,perlu_beli,1.000000
+produk perlu dibeli berapa,perlu_beli,0.778417
+harus beli produk berapa banyak,perlu_beli,1.000001
+berapa produk yang harus saya beli,perlu_beli,1.000000
+rekomendasi belanja stok,perlu_beli,0.999999
+barang yang perlu ditambah stoknya,perlu_beli,1.000000
+mau belanja ke pemasok beli apa,perlu_beli,0.545551
+restock apa saja minggu ini,perlu_beli,0.643111
+produk perlu restock tidak,perlu_beli,1.000001
+perlu beli produk lagi tidak,perlu_beli,1.000000
+rekomendasi jumlah beli produk,perlu_beli,1.000000
+pesan barang apa ke supplier,akurasi,1.000001
+barang yang harus dipesan,perlu_beli,0.615244
+tambah stok produk berapa,perlu_beli,1.000000
+apa yang harus dibeli hari senin,perlu_beli,1.000001
+list barang yang mau dibeli,perlu_beli,1.000000
+yang perlu dibelanjakan apa saja,perlu_beli,0.677918
+rekomendasi stok minggu depan,perlu_beli,1.000001
+produk dibeli berapa biar cukup,perlu_beli,0.701866
+kulakan produk berapa,perlu_beli,1.000000
+barang apa yang kurang dan harus dibeli,perlu_beli,0.999999
+saran pembelian barang,perlu_beli,1.000001
+stok produk sekarang berapa,stok,0.556423
+sisa stok produk,stok,1.000000
+produk tinggal berapa,stok,1.000000
+stok apa yang hampir habis,stok,1.000000
+barang yang stoknya menipis,stok,1.000000
+stok kritis apa saja,stok,1.000000
+stoknya produk masih ada tidak,stok,0.556423
+brp stok produk skrg,stok,0.556423
+produk masih ada berapa di gudang,stok,1.000000
+barang yang sudah habis apa saja,stok,1.000000
+stok di bawah minimum,stok,0.999999
+cek stok produk,cek_data,1.000000
+produk stoknya tinggal sedikit tidak,stok,0.999999
+jumlah stok semua barang,perlu_beli,0.591307
+sisa barang di toko,stok,1.000001
+stok produk aman tidak,stok,1.000000
+produk yang stoknya kosong,stok,0.669189
+stok minimum produk berapa,stok,1.000000
+berapa sisa produk di rak,stok,1.000000
+stok barang yang menipis apa,stok,1.000000
+barang hampir habis,stok,1.000000
+lihat stok,stok,1.000000
+stok produk masih cukup tidak,stok,1.000000
+persediaan produk berapa,stok,1.000000
+persediaan barang yang tinggal sedikit,stok,1.000000
+ada barang yang stoknya habis tidak,stok,1.000000
+seberapa akurat prediksi produk,akurasi,1.000000
+akurasi prediksi produk berapa,akurasi,0.999999
+mape produk berapa,akurasi,1.000000
+prediksi produk bisa dipercaya tidak,prediksi,1.000000
+seberapa jauh prediksi produk meleset,akurasi,1.000000
+tingkat kesalahan prediksi produk,akurasi,1.000000
+prediksinya tepat tidak,akurasi,1.000001
+akurat tidak prediksi untuk produk,akurasi,0.999999
+nilai mape,akurasi,1.000000
+error prediksi produk berapa persen,akurasi,0.999999
+seberapa bagus prediksi produk,akurasi,1.000000
+hasil uji mundur produk,akurasi,1.000000
+prediksi produk sering salah tidak,cek_data,0.999999
+persen meleset produk,akurasi,0.999999
+keakuratan prediksi,prediksi,1.000000
+akurasi produk,akurasi,1.000000
+apakah prediksi produk akurat,akurasi,0.999999
+kualitas prediksi produk,prediksi,1.000000
+seberapa yakin prediksi produk benar,akurasi,1.000000
+prediksi mana yang kurang akurat,akurasi,0.822482
+mape semua produk,akurasi,1.000000
+bisa percaya angka prediksi produk tidak,akurasi,0.999999
+selisih prediksi dengan penjualan asli produk,akurasi,1.000000
+uji akurasi prediksi,akurasi,0.749706
+prediksi produk melesetnya berapa,akurasi,0.999999
+kenapa prediksi produk naik,alasan,1.000000
+kenapa prediksi produk turun,alasan,1.000000
+knp produk turun,alasan,1.000000
+alasan prediksi produk tinggi,alasan,1.000000
+mengapa produk diprediksi sedikit,alasan,1.000001
+dari mana angka prediksi produk,alasan,1.000000
+penyebab prediksi produk naik,alasan,0.838473
+kok prediksi produk rendah,prediksi,1.000001
+kenapa produk disarankan beli banyak,alasan,1.000000
+jelaskan prediksi produk,alasan,1.000001
+kenapa angkanya segitu,alasan,0.690902
+tren produk naik atau turun,alasan,1.000000
+kenapa penjualan produk menurun,alasan,1.000001
+kenapa produk lebih laku minggu ini,prediksi,1.000000
+apa pengaruh musim ke produk,alasan,0.999999
+indeks musim produk berapa,alasan,1.000000
+kenapa prediksi beda dengan minggu lalu,alasan,1.000000
+kok produk naik terus,alasan,0.531482
+kenapa,alasan,1.000000
+jelasin kenapa produk naik,alasan,0.911125
+bagaimana cara hitung prediksi produk,cara_pakai,0.513016
+asal angka prediksi,alasan,0.999999
+kenapa disuruh beli produk,alasan,0.999999
+trennya produk bagaimana,alasan,0.999999
+kenapa prediksi produk berubah,alasan,0.999998
+cara mencatat penjualan,cara_pakai,0.655690
+gimana cara input penjualan,cara_pakai,0.757197
+cara catat barang masuk dari pemasok,cara_pakai,1.000001
+bagaimana mencatat barang rusak,cara_pakai,1.000000
+cara stok opname,cara_pakai,1.000000
+cara impor csv penjualan,cara_pakai,0.999999
+cara menambah produk baru,cara_pakai,1.000001
+cara pakai skenario,cara_pakai,1.000000
+gmn caranya tambah barang,perlu_beli,0.999999
+cara mengubah stok,cara_pakai,1.000001
+barang kedaluwarsa dicatat bagaimana,cek_data,0.773148
+salah input penjualan cara hapusnya bagaimana,cara_pakai,1.000000
+cara upload data penjualan dari excel,cara_pakai,1.000000
+barang datang dicatat di mana,cara_pakai,1.000000
+cara download laporan,cara_pakai,1.000001
+cara membuat kategori,cara_pakai,0.560813
+bagaimana cara memakai aplikasi ini,cara_pakai,0.999999
+langkah mencatat penjualan harian,cara_pakai,1.000000
+tutorial pakai aplikasi,cara_pakai,0.999999
+mulai dari mana pakai aplikasi ini,cara_pakai,0.643377
+cara hitung ulang stok di rak,cara_pakai,1.000001
+barang hilang dicatat bagaimana,cara_pakai,1.000000
+cara mengganti jumlah penjualan yang salah,cara_pakai,1.000000
+menu untuk input barang masuk di mana,cara_pakai,1.000001
+cara buat skenario promo,cara_pakai,0.999999
+bantuan cara pakai,cara_pakai,1.000000
+ada data yang salah tidak,cek_data,1.000000
+cek data,cek_data,1.000000
+ada yang perlu dicek,perlu_beli,0.771995
+periksa data penjualan,cek_data,1.000000
+ada kesalahan input tidak,cek_data,0.524685
+ada data aneh tidak,cek_data,0.999999
+peringatan hari ini apa saja,di_luar,0.000000
+tolong cek apakah ada yang salah,cek_data,0.999999
+ada yang lupa dicatat tidak,cek_data,0.999999
+data saya sudah benar belum,akurasi,0.999999
+ada masalah dengan data,cek_data,0.999999
+periksa kesalahan,cek_data,0.539381
+apa yang harus saya perhatikan hari ini,perlu_beli,0.681995
+ada yang janggal tidak,cek_data,1.000000
+cek salah ketik penjualan,cek_data,0.797270
+ada penjualan yang tidak wajar,prediksi,1.000000
+pengecekan data toko,cek_data,0.999999
+hal yang perlu dicek,perlu_beli,0.999999
+ada barang yang lama tidak laku,cek_data,1.000000
+barang yang tidak terjual sebulan,prediksi,0.665989
+selisih stok opname besar tidak,cek_data,1.000001
+cek kesehatan data,cek_data,1.000000
+ada yang aneh dengan penjualan,cek_data,1.000000
+apakah datanya sudah lengkap,cek_data,0.999999
+ingatkan saya kalau ada yang salah,cek_data,1.000000
+siapa presiden indonesia,di_luar,0.000000
+resep nasi goreng,di_luar,0.000000
+cuaca besok hujan tidak,akurasi,0.777261
+jam berapa sekarang,di_luar,0.000000
+ceritakan lelucon,di_luar,0.000000
+skor bola tadi malam,di_luar,0.000000
+harga emas hari ini,di_luar,0.000000
+kamu siapa,di_luar,0.000000
+terjemahkan ke bahasa inggris,di_luar,0.000000
+buatkan puisi,di_luar,0.000000
+rekomendasi film bagus,perlu_beli,0.571386
+berapa kurs dolar,di_luar,0.000000
+jadwal sholat jumat,di_luar,0.000000
+cara masak rendang,cara_pakai,0.468554
+lagu yang lagi viral,di_luar,0.000000
+nomor telepon pemadam kebakaran,di_luar,0.000000
+halo,di_luar,0.000000
+terima kasih,di_luar,0.000000
+selamat pagi,di_luar,0.000000
+kirim pesan ke istri saya,akurasi,0.707107
+ibukota jepang apa,di_luar,0.000000
+hitung pajak penghasilan,akurasi,0.560913
+tips diet sehat,di_luar,0.000000
+berita terbaru hari ini,di_luar,0.000000
+minggu depan kira kira laku berapa,prediksi,0.930463
+prediksi laku produk,prediksi,1.000000
+berapa yang laku minggu ini untuk produk,prediksi,0.999999
+kalau produk minggu ini laku berapa ya,prediksi,0.999999
+produk diperkirakan laku berapa biji,prediksi,0.999999
+perkiraan jual produk,prediksi,1.000000
+penjualan produk minggu depan diperkirakan berapa,prediksi,1.000000
+tampilkan prediksi,prediksi,1.000000
+prediksi minggu ini apa saja,prediksi,1.000000
+angka perkiraan penjualan,prediksi,0.999999
+produk yang diprediksi paling laku,prediksi,1.000000
+produk minggu ini bakal ramai tidak,prediksi,1.000001
+berapa target jual produk minggu ini,prediksi,0.777015
+laku berapa produk nanti,prediksi,1.000000
+perkiraan laku semua produk,prediksi,1.000000
+prediksi terjual produk minggu ini,prediksi,0.727783
+berapa kira kira produk habis terjual minggu ini,stok,1.000000
+proyeksi penjualan produk,prediksi,1.000000
+estimasi penjualan produk,prediksi,1.000000
+produk paling banyak dicari minggu ini,prediksi,1.000001
+senin belanja apa saja,perlu_beli,0.629178
+barang yang harus dikulak,perlu_beli,1.000000
+berapa yang harus dibelanjakan untuk produk,perlu_beli,1.000000
+perlu tambah produk berapa,perlu_beli,1.000001
+produk harus beli lagi berapa,perlu_beli,1.000000
+belanja apa minggu ini,perlu_beli,1.000001
+stok yang harus ditambah,perlu_beli,1.000000
+apa saja yang mesti dibeli,perlu_beli,1.000000
+rekomendasi restock,perlu_beli,1.000001
+jumlah yang perlu dibeli,perlu_beli,1.000000
+pesan produk ke supplier berapa,akurasi,1.000001
+belanjaan minggu ini apa,prediksi,1.000001
+produk kurang berapa untuk minggu depan,prediksi,1.000000
+yang harus diisi ulang apa saja,perlu_beli,1.000001
+barang apa yang perlu dipesan minggu ini,perlu_beli,0.999999
+saran restock produk,perlu_beli,1.000000
+perlu restock apa,perlu_beli,1.000001
+isi stok apa dulu,stok,0.556423
+beli produk berapa supaya tidak kehabisan,perlu_beli,1.000000
+target stok produk berapa,stok,1.000000
+stok produk tinggal berapa,stok,1.000000
+sisa produk berapa,stok,0.846705
+stok habis apa saja,stok,1.000000
+produk masih ada stoknya,stok,0.556423
+stok yang kurang dari minimum,stok,0.999999
+barang yang stoknya sudah sedikit,stok,1.000000
+jumlah produk di gudang,stok,1.000000
+stok produk saat ini,stok,0.556423
+produk sudah habis belum,stok,1.000000
+stok tipis apa saja,stok,1.000000
+lihat sisa stok semua barang,stok,0.999999
+persediaan menipis,stok,0.680889
+barang di rak tinggal sedikit,stok,1.000000
+stok gudang berapa,stok,1.000000
+sisa stok minimum,stok,0.999999
+stok produk cukup tidak sampai minggu depan,stok,0.775268
+berapa stok tercatat produk,stok,1.000000
+stok menipis,stok,1.000000
+barang yang hampir kosong,stok,1.000000
+stok terakhir produk,stok,0.556423
+seberapa tepat prediksinya,akurasi,1.000000
+mape produk bagus tidak,akurasi,0.643685
+persentase kesalahan prediksi,akurasi,1.000000
+akurasinya berapa persen,akurasi,0.999999
+prediksi produk meleset berapa persen,akurasi,1.000000
+tingkat ketepatan prediksi,akurasi,1.000000
+seberapa sering prediksi meleset,akurasi,0.760317
+produk prediksinya akurat atau tidak,akurasi,0.999999
+error mape produk,akurasi,1.000000
+nilai akurasi prediksi,akurasi,1.000001
+prediksi bisa dipegang tidak,prediksi,1.000000
+seberapa jauh selisih prediksi,akurasi,0.597587
+prediksi produk bisa diandalkan tidak,prediksi,1.000000
+produk mana yang prediksinya paling meleset,akurasi,0.594099
+mape produk masuk kategori apa,akurasi,0.999999
+akurasi prediksi semua barang,akurasi,0.999999
+seberapa benar angka prediksinya,akurasi,1.000000
+prediksi yang kurang akurat apa saja,akurasi,1.000000
+persen error prediksi,akurasi,0.999999
+hasil uji akurasi produk,akurasi,0.999999
+kenapa produk naik minggu ini,alasan,1.000000
+alasan produk disarankan restock,alasan,1.000000
+kenapa prediksinya kecil,alasan,0.999998
+kenapa produk diprediksi banyak,alasan,1.000000
+mengapa angkanya naik,alasan,1.000001
+kok prediksinya turun,alasan,0.593008
+apa penyebab produk turun,alasan,0.810899
+kenapa harus beli banyak produk,perlu_beli,0.999999
+jelaskan kenapa produk turun,alasan,1.000001
+alasan angka prediksi produk,alasan,1.000000
+tren penjualan produk,alasan,1.000000
+pengaruh musim terhadap penjualan produk,alasan,1.000000
+kenapa produk lagi sepi,alasan,1.000001
+kenapa produk ramai,alasan,1.000000
+apa yang bikin prediksi produk naik,alasan,1.000001
+kenapa rekomendasinya segitu,alasan,1.000000
+asal usul angka prediksi produk,alasan,0.999999
+kenapa produk beda dari biasanya,alasan,1.000000
+kenapa prediksi naik padahal minggu lalu sepi,alasan,0.622164
+penjelasan prediksi produk,prediksi,1.000000
+cara catat penjualan hari ini,cara_pakai,1.000000
+bagaimana cara tambah stok barang datang,perlu_beli,0.751404
+cara mencatat barang kedaluwarsa,cara_pakai,0.741455
+cara input stok opname,cara_pakai,0.999999
+cara import file penjualan,cara_pakai,0.999999
+cara daftar produk baru,cara_pakai,1.000000
+cara bikin skenario,cara_pakai,1.000000
+cara hapus penjualan yang salah,cara_pakai,1.000000
+cara edit produk,cara_pakai,1.000000
+cara menulis penjualan kemarin,cara_pakai,0.999999
+di mana tombol catat penjualan,cara_pakai,1.000000
+cara reset data demo,cek_data,1.000000
+cara ganti nama toko,cara_pakai,1.000000
+bagaimana cara melihat prediksi,cara_pakai,0.999999
+cara lihat riwayat stok,stok,0.999999
+cara isi stok awal,cara_pakai,0.641067
+cara pakai rekomendasi stok,cara_pakai,0.539876
+cara unduh laporan excel,cara_pakai,1.000000
+caranya mencatat barang hilang,cara_pakai,1.000000
+panduan pakai aplikasi,cara_pakai,0.999999
+tolong cek data saya,cek_data,1.000000
+ada catatan yang aneh tidak,cek_data,0.999999
+periksa data stok,cek_data,0.821656
+ada angka penjualan yang janggal,cek_data,1.000000
+ada salah input tidak hari ini,cek_data,0.999999
+apa ada yang perlu saya perbaiki,perlu_beli,1.000000
+cek apakah penjualan sudah dicatat,cek_data,0.999999
+data penjualan hari ini sudah masuk belum,cek_data,0.462025
+ada barang yang tidak laku lama,cek_data,1.000000
+ada peringatan tidak,di_luar,0.000000
+cek kesalahan data,cek_data,0.999999
+data mana yang perlu diperiksa,cek_data,1.000001
+ada selisih stok tidak,cek_data,1.000000
+penjualan yang mencurigakan,prediksi,1.000000
+apakah ada data yang kurang,cek_data,1.000000
+tolong periksa catatan toko,cek_data,1.000000
+cek apakah ada yang tidak beres,cek_data,1.000000
+ada yang salah ketik tidak,cek_data,1.000000
+pemeriksaan data,cek_data,0.999999
+apa yang perlu dibereskan,perlu_beli,1.000000
+siapa kamu sebenarnya,di_luar,0.000000
+main game yuk,di_luar,0.000000
+cara daftar bpjs,cara_pakai,0.754969
+berapa umur kamu,di_luar,0.000000
+jadwal kereta ke bandung,di_luar,0.000000
+cara bikin kopi enak,cara_pakai,0.772517
+tim bola favorit kamu,di_luar,0.000000
+ongkir ke surabaya berapa,di_luar,0.000000
+hari libur nasional bulan depan,prediksi,0.710075
+cara mengurus ktp,cara_pakai,0.468554
+pinjam uang dong,di_luar,0.000000
+apa kabar,di_luar,0.000000

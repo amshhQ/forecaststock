@@ -52,6 +52,7 @@ class DatabaseSeeder extends Seeder
     public function seedDemoData(User $user): void
     {
         DB::transaction(function () use ($user) {
+            $user->chatLogs()->delete();
             $user->products()->delete();
             $user->categories()->delete();
             $user->scenarios()->delete();
