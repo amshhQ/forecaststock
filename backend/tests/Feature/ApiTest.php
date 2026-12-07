@@ -243,6 +243,18 @@ class ApiTest extends TestCase
         $this->assertSame($rows, Sale::count());
     }
 
+    public function test_reset_data_demo_menghapus_catatan_pertanyaan_asisten(): void
+    {
+        $demo = $this->demoUser();
+        Sanctum::actingAs($demo);
+        $this->postJson('/api/assistant/chat', ['message' => 'stok gula'])->assertOk();
+        $this->assertSame(1, $demo->chatLogs()->count());
+
+        $this->postJson('/api/demo/reset')->assertOk();
+
+        $this->assertSame(0, $demo->chatLogs()->count());
+    }
+
     public function test_data_demo_hanya_berisi_penjualan_sampai_kemarin(): void
     {
         Carbon::setTestNow('2026-11-13');
