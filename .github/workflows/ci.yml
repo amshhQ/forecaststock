@@ -38,6 +38,20 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest -v
 
+  asisten:
+    name: PyTest (model asisten)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: scripts/asisten
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -v
+
   frontend:
     name: Lint + build (React)
     runs-on: ubuntu-latest
@@ -57,7 +71,7 @@ jobs:
 
   deploy:
     name: Deploy ke Hostinger
-    needs: [backend, python, frontend]
+    needs: [backend, python, asisten, frontend]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     concurrency: deploy
