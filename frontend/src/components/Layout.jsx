@@ -4,6 +4,7 @@ import { Navigate, NavLink, Outlet, useNavigate } from 'react-router'
 import { toast } from 'sonner'
 import { api } from '../api/client'
 import { useAuthStore } from '../stores/authStore'
+import AssistantPanel from './AssistantPanel'
 import { Icon, Logo } from './icons'
 
 const MENU = [
@@ -129,7 +130,7 @@ export default function Layout() {
         </div>
       </aside>
 
-      <main id="konten" className="min-w-0 flex-1 px-4 py-6 md:px-8 md:py-8">
+      <main id="konten" className="min-w-0 flex-1 px-4 pb-24 pt-6 md:px-8 md:pb-24 md:pt-8">
         <div className="mx-auto max-w-6xl">
           {user?.is_demo && (
             <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-900 ring-1 ring-amber-200">
@@ -149,6 +150,7 @@ export default function Layout() {
           <Outlet />
         </div>
       </main>
+      <AssistantPanel />
     </div>
   )
 }
