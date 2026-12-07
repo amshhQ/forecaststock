@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\AssistantController;
 use App\Http\Controllers\Api\AuthController;
 use App\Http\Controllers\Api\CategoryController;
 use App\Http\Controllers\Api\DemoController;
@@ -51,4 +52,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/forecasts/{id}', [ForecastController::class, 'show']);
     Route::get('/recommendations', [ForecastController::class, 'recommendations']);
     Route::get('/dashboard', [ForecastController::class, 'dashboard']);
+
+    Route::post('/assistant/chat', [AssistantController::class, 'chat'])->middleware('throttle:30,1');
+    Route::get('/assistant/checks', [AssistantController::class, 'checks']);
 });
