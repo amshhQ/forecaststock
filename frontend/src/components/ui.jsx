@@ -244,7 +244,7 @@ export function Table({ children }) {
   return (
     <>
       <p className="mb-1.5 text-xs text-stone-500 sm:hidden">Geser tabel ke samping untuk melihat kolom lain.</p>
-      <div className="overflow-x-auto rounded-xl border border-stone-200 bg-white shadow-sm">
+      <div className="relative overflow-x-auto rounded-xl border border-stone-200 bg-white shadow-sm">
         <table className="min-w-full divide-y divide-stone-200 text-sm">{children}</table>
       </div>
     </>
