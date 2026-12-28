@@ -176,12 +176,15 @@ class DataCheckService
     private function idleProducts($products): array
     {
         $limit = CarbonImmutable::today()->subDays(self::IDLE_DAYS);
+        $lastSales = DB::table('product_sales_summary')
+            ->whereIn('product_id', $products->pluck('id'))
+            ->pluck('last_sale_date', 'product_id');
         $checks = [];
         foreach ($products as $product) {
             if ($product->current_stock <= 0) {
                 continue;
             }
-            $last = $product->sales->max('sale_date');
+            $last = $lastSales[$product->id] ?? null;
             $since = $last ? CarbonImmutable::parse($last) : CarbonImmutable::parse($product->created_at)->startOfDay();
             if ($since->lessThan($limit)) {
                 $checks[] = $this->check('lama_tidak_terjual', 'info', sprintf(
